@@ -59,10 +59,10 @@ To authorize yourself, you first need to know your unique Telegram User ID.
 
 ### 2. Authorize a User
 
-Use the `manage_users.py` script located in the project's root directory to add your `user_id` to the database.
+Use the `manage_users.py` script located in this directory to add your `user_id` to the database. Note that because you are running a script from within a package, you need to use the `-m` flag.
 
 ```bash
-python manage_users.py add 123456789
+python -m telegram_bot.manage_users add 123456789
 ```
 (Replace `123456789` with your actual User ID).
 
@@ -70,16 +70,16 @@ python manage_users.py add 123456789
 
 You can use the `manage_users.py` script to `add`, `remove`, or `list` authorized users at any time.
 
--   **Add a user:** `python manage_users.py add <USER_ID>`
--   **Remove a user:** `python manage_users.py remove <USER_ID>`
--   **List all users:** `python manage_users.py list`
+-   **Add a user:** `python -m telegram_bot.manage_users add <USER_ID>`
+-   **Remove a user:** `python -m telegram_bot.manage_users remove <USER_ID>`
+-   **List all users:** `python -m telegram_bot.manage_users list`
 
 ## Running the Bot
 
 Once you have installed the dependencies, configured the token, and authorized at least one user, you can run the bot with the following command from the project's root directory:
 
 ```bash
-python telegram_bot/bot.py
+python -m telegram_bot.bot
 ```
 
 The bot will start polling for new messages. You can stop it by pressing `Ctrl-C`.

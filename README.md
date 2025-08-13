@@ -10,8 +10,7 @@ This project is a personal assistant that uses a Large Language Model (LLM) to i
   - `planandexecute/`: Plan and Execute agent.
 - `tools/`: Contains the tools that the agents can use.
 - `mcps/`: Contains the MCPS components.
-- `telegram_bot/`: Contains the Telegram bot implementation. For detailed instructions on how to set up and run the bot, see the **[Telegram Bot Guide](./telegram_bot/README.md)**.
-- `manage_users.py`: A command-line script to manage authorized users for the bot.
+- `telegram_bot/`: Contains the Telegram bot implementation, including the `manage_users.py` script. For detailed instructions, see the **[Telegram Bot Guide](./telegram_bot/README.md)**.
 - `requirements.txt`: Python dependencies.
 
 ## Overview

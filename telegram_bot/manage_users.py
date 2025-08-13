@@ -1,11 +1,7 @@
 
 import argparse
-import sys
 
-# Add the project root to the python path so we can import the database module
-sys.path.insert(0, '.')
-
-from telegram_bot.database import add_authorized_user, remove_authorized_user, get_authorized_users, init_db
+from .database import add_authorized_user, remove_authorized_user, get_authorized_users, init_db
 
 def main():
     # Initialize the database first to ensure tables exist
